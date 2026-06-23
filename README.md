@@ -1,12 +1,8 @@
 # MoSE: Mixture-of-Scale-Experts for Medical Image Restoration
 
-Official implementation of MoSE: Mixture-of-Scale-Experts for Medical Image Restoration.
 
 ## Status: 
-Code and dataset are currently being cleaned, documented, and undergoing internal approval for open-source release.
-The code will be released soon.
-
-⸻
+Code and dataset are currently being organized and undergoing internal approval for open-source release.
 
 ## Overview
 
